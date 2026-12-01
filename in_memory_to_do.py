@@ -49,7 +49,7 @@ def main():
         print("5. Exit")
         print("="*30)
 
-        choice = get_number("enter your choice(1/2/3/4/5): ")
+        choice = get_number("enter your choice (1/2/3/4/5): ")
 
         if choice == 1:
             add_task()
